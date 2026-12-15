@@ -5,6 +5,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+# The automatic GitHub token can only read this repo.
+permissions:
+  contents: read
+
 jobs:
   compile:
     runs-on: ubuntu-latest

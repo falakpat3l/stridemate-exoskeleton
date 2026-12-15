@@ -1,0 +1,11 @@
+# Dependabot opens one pull request a month when an add-on or package has an update,
+# including security fixes. Review and merge it like any other change.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github_actions_root:
+        patterns: ["*"]
