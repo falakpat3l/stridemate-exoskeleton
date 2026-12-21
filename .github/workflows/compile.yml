@@ -13,7 +13,7 @@ jobs:
   compile:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # secrets.h is not in the repository; use the example values for CI.
       - name: Create placeholder secrets.h
